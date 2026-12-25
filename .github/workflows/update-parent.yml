@@ -8,7 +8,7 @@ jobs:
       matrix:
         include:
             - repo: CheatBreakerNet/Bukkit-API
-              branch: main
+              branch: master
     steps:
       - name: Push to repo
         uses: peter-evans/repository-dispatch@v3
