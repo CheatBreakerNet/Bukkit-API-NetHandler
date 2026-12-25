@@ -7,7 +7,7 @@
     <groupId>com.cheatbreaker</groupId>
     <artifactId>CheatBreakerAPINetHandler</artifactId>
     <name>CheatBreakerAPINetHandler</name>
-    <version>${revision}-SNAPSHOT</version>
+    <version>${revision}</version>
 
     <properties>
         <revision>2026.12.0</revision>
